@@ -1,0 +1,60 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Rethink+Sans:ital,wght@0,400..800;1,400..800&display=swap');
+*{
+    font-family: "DM Sans", sans-serif;;
+}
+.div2{
+    padding: 60px 60px 30px 20px;
+}
+.formUser {
+    background-color: #e7e9f6;
+    box-shadow: 4px 0px 10px rgba(0,0,0,0.15), -4px 0px 10px rgba(0,0,0,0.15);
+    border-radius: 20px;
+    padding: 35px;
+    margin-bottom: 30px;
+}
+h3{
+    color: #e7766d;
+    font-family: sans-serif;
+}
+table{
+    border-radius: 20px;
+}
+.text{
+     color: #101c42;
+     display: flex;
+     align-items: center;
+     text-align: center;
+     justify-content: center;
+}
+.text i{
+     padding-right: 10px;
+}
+.tabla-personalizada{
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 4px 0px 10px rgba(0,0,0,0.15), -4px 0px 10px rgba(0,0,0,0.15);
+}
+
+/* encabezado */
+.tabla-personalizada thead th{
+    background-color: #e7766d;
+    color: white;
+}
+
+/* celdas */
+.tabla-personalizada tbody td{
+    background-color: #e7e9f6;
+}
+
+.tabla-personalizada td, .tabla-personalizada th{
+    border: none;
+}
+.perfil-content{
+    display: flex;
+    flex-direction: row;
+    justify-content: right;
+    text-align: right;
+}
+.texto-foto{
+    padding: 20px;
+}
